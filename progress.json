@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-28T16:26:39.130Z",
+  "items": {
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-28T16:26:43.925Z",
+      "last_pushed_at": "2026-12-28T16:26:43.925Z",
+      "language": "python",
+      "lines": 8
+    }
+  }
+}
